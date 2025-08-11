@@ -2,7 +2,7 @@
 
 A modern, responsive portfolio website showcasing Prateek Bhardwaj's skills, projects, and experience as a Frontend Developer. Features stunning animations, modern design elements, and interactive components.
 
-## 🚀 Features
+##  Features
 
 - **Modern Design**: Clean, professional design with advanced animations and glassmorphism effects
 - **Fully Responsive**: Optimized for all devices and screen sizes with mobile-first approach
@@ -13,7 +13,7 @@ A modern, responsive portfolio website showcasing Prateek Bhardwaj's skills, pro
 - **Glassmorphism Effects**: Modern backdrop blur and transparency effects
 - **Dynamic Typography**: Animated gradient text with glowing effects and smooth transitions
 
-## 📱 Sections
+##  Sections
 
 1. **Hero Section** - Introduction with animated gradient text, floating particles, and call-to-action buttons
 2. **About** - Personal description with enhanced statistics and modern card design
@@ -23,7 +23,7 @@ A modern, responsive portfolio website showcasing Prateek Bhardwaj's skills, pro
 6. **Education** - Academic background and certifications with modern iconography
 7. **Contact** - Contact information, social links, and styled contact form
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5** - Semantic markup and modern structure
 - **CSS3** - Advanced styling with Flexbox, Grid, CSS Variables, and modern features
@@ -32,7 +32,7 @@ A modern, responsive portfolio website showcasing Prateek Bhardwaj's skills, pro
 - **Google Fonts** - Typography (Inter font family with multiple weights)
 - **CSS Animations** - Keyframes, transitions, and advanced animation techniques
 
-## 🎨 Design Features
+##  Design Features
 
 ### Visual Enhancements
 - **Gradient Backgrounds**: Multi-color gradients with smooth transitions
@@ -50,7 +50,7 @@ A modern, responsive portfolio website showcasing Prateek Bhardwaj's skills, pro
 - **Floating Elements**: Subtle floating animations for visual interest
 - **Gradient Text**: Animated gradient text with glowing effects
 
-## 📋 Portfolio Content
+##  Portfolio Content
 
 ### Personal Information
 - **Name**: Prateek Bhardwaj
@@ -94,7 +94,7 @@ A modern, responsive portfolio website showcasing Prateek Bhardwaj's skills, pro
 - **Introduction to Cybersecurity** – Cisco Networking Academy
 - **CCC (Course on Computer Concepts)** – NIELIT
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. **Clone or download** the repository
 2. **Open `index.html`** in your web browser
@@ -111,7 +111,7 @@ The portfolio currently uses a beautiful gradient placeholder. To add your own p
 
 **Recommended image specs**: 400x400 pixels or larger, JPG format for best quality
 
-## 🎯 Key Features
+##  Key Features
 
 ### Animation System
 - **Gradient Shifts**: Smooth color transitions throughout the interface
@@ -130,7 +130,7 @@ The portfolio currently uses a beautiful gradient placeholder. To add your own p
 - **Efficient Transitions**: Optimized CSS properties for better rendering
 - **Modern CSS**: Uses latest CSS features for enhanced performance
 
-## 📱 Responsive Design
+##  Responsive Design
 
 The website is optimized for:
 - **Desktop computers** (1200px+)
@@ -138,7 +138,7 @@ The website is optimized for:
 - **Mobile phones** (320px - 767px)
 - **All modern browsers** with progressive enhancement
 
-## 🎨 Color Scheme
+## Color Scheme
 
 - **Primary**: #667eea (Blue)
 - **Secondary**: #764ba2 (Purple)
@@ -146,22 +146,22 @@ The website is optimized for:
 - **Text**: #2d3748 (Dark Gray)
 - **Background**: #f7fafc (Light Gray)
 
-## 🌟 Browser Support
+##  Browser Support
 
 - **Chrome** (latest) - Full support
 - **Firefox** (latest) - Full support
 - **Safari** (latest) - Full support
 - **Edge** (latest) - Full support
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 🤝 Contributing
+##  Contributing
 
 Feel free to submit issues and enhancement requests! The codebase is well-structured and documented for easy contributions.
 
-## 🔧 Customization
+##  Customization
 
 ### Easy Modifications
 - **Colors**: Update CSS custom properties for quick theme changes
